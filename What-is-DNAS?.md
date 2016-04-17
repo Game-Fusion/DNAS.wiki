@@ -1,0 +1,1 @@
+DNAS stands for Dynamic Network Authentication System. DNAS will be used by games and possibly apps as a main server to connect globally.
